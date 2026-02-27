@@ -1,0 +1,60 @@
+# Dependencies
+node_modules/
+yarn.lock
+package-lock.json
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# Debugging
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Certificates & Keys
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# OS Files
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build outputs
+build/
+.gradle/
+.m2/
+
+# iOS/Android specific
+ios/Pods/
+android/.gradle/
+*.o
+*.a
+*.so
+
+# Testing
+coverage/
+.nyc_output/
